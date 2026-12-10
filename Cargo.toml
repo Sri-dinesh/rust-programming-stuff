@@ -1,0 +1,94 @@
+[package]
+name = "rust_lab"
+version = "0.1.0"
+edition = "2021"
+description = "VCE-R22 Rust Programming lab: Weeks 1-14, Experiments 1-20"
+
+# Every program is listed explicitly so each weekN/*.rs file builds
+# as its own binary:  cargo run --bin ex01_hello_world
+# The default binary (src/main.rs) is the root menu program:  cargo run --bin main
+autobins = false
+
+[[bin]]
+name = "main"
+path = "src/main.rs"
+
+[[bin]]
+name = "ex01_hello_world"
+path = "week1/ex01_hello_world.rs"
+
+[[bin]]
+name = "ex02_variables_mutability"
+path = "week1/ex02_variables_mutability.rs"
+
+[[bin]]
+name = "ex03_type_casting"
+path = "week2/ex03_type_casting.rs"
+
+[[bin]]
+name = "ex04_arithmetic"
+path = "week2/ex04_arithmetic.rs"
+
+[[bin]]
+name = "ex05_student_grades"
+path = "week3/ex05_student_grades.rs"
+
+[[bin]]
+name = "ex06_prime_numbers"
+path = "week3/ex06_prime_numbers.rs"
+
+[[bin]]
+name = "ex07_functions_sum"
+path = "week4/ex07_functions_sum.rs"
+
+[[bin]]
+name = "ex08_vector_strings"
+path = "week4/ex08_vector_strings.rs"
+
+[[bin]]
+name = "ex09_iterators"
+path = "week5/ex09_iterators.rs"
+
+[[bin]]
+name = "ex10_string_operations"
+path = "week6/ex10_string_operations.rs"
+
+[[bin]]
+name = "ex11_panic_and_recoverable_errors"
+path = "week7/ex11_panic_and_recoverable_errors.rs"
+
+[[bin]]
+name = "ex12_result_option"
+path = "week8/ex12_result_option.rs"
+
+[[bin]]
+name = "ex13_ownership_movement"
+path = "week8/ex13_ownership_movement.rs"
+
+[[bin]]
+name = "ex14_ownership_in_functions"
+path = "week9/ex14_ownership_in_functions.rs"
+
+[[bin]]
+name = "ex15_cargo_demo"
+path = "week10/ex15_cargo_demo.rs"
+
+[[bin]]
+name = "ex16_trait"
+path = "week11/ex16_trait.rs"
+
+[[bin]]
+name = "ex17_pattern_matching"
+path = "week11/ex17_pattern_matching.rs"
+
+[[bin]]
+name = "ex18_generics"
+path = "week12/ex18_generics.rs"
+
+[[bin]]
+name = "ex19_file_operations"
+path = "week13/ex19_file_operations.rs"
+
+[[bin]]
+name = "ex20_multithreaded_web_server"
+path = "week14/ex20_multithreaded_web_server.rs"
